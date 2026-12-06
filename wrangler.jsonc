@@ -1,6 +1,8 @@
 {
   // Static-assets-only Worker serving the MkDocs output.
   // Build it first with `npm run build:site` (writes to ./site).
+  // build:site must use the theme's `build:all`: plain `build` skips
+  // material/.overrides, which mkdocs.yml needs (custom_dir + hooks).
   "name": "all-docs",
   "compatibility_date": "2026-11-01",
   "assets": {
