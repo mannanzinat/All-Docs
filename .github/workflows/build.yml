@@ -64,7 +64,7 @@ jobs:
 
       - name: Build project
         run: |
-          npm run build
+          npm run build:all
           git diff --name-only
 
   pypi:
